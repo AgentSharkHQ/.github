@@ -25,5 +25,5 @@ The agent economy has protocols (MCP, A2A, x402) but no operating system. Agents
 ## Links
 
 - [Our Website](https://agentshark.dev)
-- [Documentation](https://agentshark.dev/docs)
+- [Documentation](https://docs.agentshark.dev)
 - [MCP Server GitHub](https://github.com/agentsharkhq/agentshark)
